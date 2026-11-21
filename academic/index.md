@@ -34,6 +34,8 @@ William M Volckmann II. The effects of market size, wealth, and network effects 
 
 
 ### White Papers and Research Notes
+Brown, Gregory, Christian Lundblad, and William M Volckmann II. AI Buildout Risk in Private Real Assets *Institute for Private Capital White Paper* (2026). [Full-text PDF](https://uncipc.com/publication/ai-buildout-risk-ra/)
+
 Brown, Gregory, Christian Lundblad, and William M Volckmann II. Risk-Adjusted Performance of Private Funds: What Do We Know? *Institute for Private Capital White Paper* (2026). [Full-text PDF](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7413758)
 
 Brown, Gregory, and William M Volckmann II. Independent Sponsors: Investment Characteristics and Performance *Institute for Private Capital White Paper* (2026). [Full-text PDF](https://uncipc.com/publication/independent-sponsors/)

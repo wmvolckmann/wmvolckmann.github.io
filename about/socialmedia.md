@@ -1,6 +1,7 @@
 ---
 layout: page
 title: "Social Media as the Anti-Therapist"
+permalink: /about/socialmedia/
 ---
 
 Social media is anti-therapy; everything a good therapist fosters in a person, social media fosters the opposite.

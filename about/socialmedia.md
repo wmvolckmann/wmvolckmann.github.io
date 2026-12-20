@@ -1,11 +1,11 @@
 ---
 layout: page
-title: "Social Media as the Anti-Therapist"
+title: "Social Media is an Anti-Therapist"
 permalink: /about/socialmedia/
 exclude: true
 ---
 
-Social media is anti-therapy; everything a good therapist fosters in a person, social media fosters the opposite.
+Everything a good therapist fosters in a person, social media fosters the opposite. Social media is an anti-therapist.
 
 | A good therapist fosters | Social media fosters |
 |---|---|

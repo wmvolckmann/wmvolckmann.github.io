@@ -29,6 +29,7 @@ Hi.
 * [My](https://youtu.be/vPQK9yEjJ8E) [best](https://youtu.be/ryGWz79q0TM)
   [(only?!)](https://youtu.be/NmfF18jSU_c) [friends](https://youtu.be/vqGo6AzBPvk)
   [are](https://youtu.be/D8_4oXLJmC4) [stray](https://youtu.be/sO0uWgMzu6E)
-  [cats](https://youtu.be/pVxQLtNb5uA)  
+  [cats](https://youtu.be/pVxQLtNb5uA)
+* I am not on social media. [This](/about/socialmedia/) is why.
 * The least interesting person to ever have their own personal website
 * You must be really bored if you're reading this
